@@ -1,4 +1,4 @@
-# TrendPulse – Trending News Data Pipeline
+﻿# TrendPulse â€“ Trending News Data Pipeline
 
 A Python-based data pipeline that collects trending stories from Hacker News, cleans and processes the data, performs exploratory data analysis, and generates visualizations to identify content trends.
 
@@ -65,26 +65,26 @@ TrendPulse is a four-stage data pipeline built using Python. It uses the Hacker 
 
 ```text
 TrendPulse/
-│
-├── data/
-│   ├── trends_20261214.json
-│   ├── trends_clean_20261214.csv
-│   ├── category_analysis.csv
-│   ├── top_authors.csv
-│   └── keyword_frequency.csv
-│
-├── output/
-│   ├── category_distribution.png
-│   ├── category_scores.png
-│   ├── score_vs_comments.png
-│   └── top_10_stories.png
-│
-├── task1_data_collection.py
-├── task2_data_cleaning.py
-├── task3_data_analysis.py
-├── task4_visualization.py
-├── .gitignore
-└── README.md
+â”‚
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ trends_20261214.json
+â”‚   â”œâ”€â”€ trends_clean_20261214.csv
+â”‚   â”œâ”€â”€ category_analysis.csv
+â”‚   â”œâ”€â”€ top_authors.csv
+â”‚   â””â”€â”€ keyword_frequency.csv
+â”‚
+â”œâ”€â”€ output/
+â”‚   â”œâ”€â”€ category_distribution.png
+â”‚   â”œâ”€â”€ category_scores.png
+â”‚   â”œâ”€â”€ score_vs_comments.png
+â”‚   â””â”€â”€ top_10_stories.png
+â”‚
+â”œâ”€â”€ task1_data_collection.py
+â”œâ”€â”€ task2_data_cleaning.py
+â”œâ”€â”€ task3_data_analysis.py
+â”œâ”€â”€ task4_visualization.py
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 ## Sample Results
@@ -126,7 +126,7 @@ Additional analysis:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sahithibadugu17/TrendPulse.git
 cd TrendPulse
 ```
 
@@ -159,8 +159,8 @@ python task4_visualization.py
 
 **Sahithi Badugu**
 
-B.Tech – Computer Science and Engineering (AI & ML)
+B.Tech â€“ Computer Science and Engineering (AI & ML)
 
 ---
 
-*TrendPulse – Turning trending news into meaningful insights using Python.*
+*TrendPulse â€“ Turning trending news into meaningful insights using Python.*
